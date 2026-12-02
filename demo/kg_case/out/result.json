@@ -1,0 +1,254 @@
+{
+  "case_id": "demo-kg-001",
+  "status": "ok",
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "type": "method",
+        "label": "GCN",
+        "aliases": [
+          "Graph Convolutional Network"
+        ],
+        "paper": "primary",
+        "mentions": [
+          {
+            "source_id": "10.1000/primary",
+            "paragraph_id": "p1",
+            "quote": "scalable graph convolutional network (GCN)"
+          }
+        ],
+        "confidence": 0.95
+      },
+      {
+        "id": "n2",
+        "type": "method",
+        "label": "GAT",
+        "aliases": [
+          "Graph Attention Networks"
+        ],
+        "paper": "secondary",
+        "mentions": [
+          {
+            "source_id": "10.2000/secondary",
+            "paragraph_id": "q1",
+            "quote": "Graph Attention Networks (GAT)"
+          }
+        ],
+        "confidence": 0.95
+      },
+      {
+        "id": "n3",
+        "type": "task",
+        "label": "semi-supervised node classification",
+        "paper": "primary",
+        "mentions": [
+          {
+            "source_id": "10.1000/primary",
+            "paragraph_id": "p1",
+            "quote": "semi-supervised node classification"
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "id": "n4",
+        "type": "metric",
+        "label": "accuracy",
+        "paper": "primary",
+        "mentions": [
+          {
+            "source_id": "10.1000/primary",
+            "paragraph_id": "p3",
+            "quote": "accuracy"
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "id": "n5",
+        "type": "material",
+        "label": "Cora",
+        "paper": "primary",
+        "mentions": [
+          {
+            "source_id": "10.1000/primary",
+            "paragraph_id": "p3",
+            "quote": "Cora dataset"
+          }
+        ],
+        "confidence": 0.95
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "type": "uses",
+        "source": "n1",
+        "target": "n3",
+        "condition": null,
+        "paper": "primary",
+        "evidence": [
+          {
+            "source_id": "10.1000/primary",
+            "paragraph_id": "p1",
+            "quote": "graph convolutional network (GCN) for semi-supervised node classification"
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "id": "e2",
+        "type": "compares",
+        "source": "n1",
+        "target": "n2",
+        "condition": "uniform vs learned attention",
+        "paper": "secondary",
+        "evidence": [
+          {
+            "source_id": "10.2000/secondary",
+            "paragraph_id": "q1",
+            "quote": "learned attention weights over neighbors instead of uniform aggregation"
+          }
+        ],
+        "confidence": 0.9
+      },
+      {
+        "id": "e3",
+        "type": "outperforms",
+        "source": "n2",
+        "target": "n1",
+        "condition": "on Cora",
+        "paper": "secondary",
+        "evidence": [
+          {
+            "source_id": "10.2000/secondary",
+            "paragraph_id": "q2",
+            "quote": "GAT improves accuracy to 83.0% on Cora, outperforming GCN by 1.5 points"
+          }
+        ],
+        "confidence": 0.95
+      }
+    ],
+    "queries": [
+      {
+        "id": "q1",
+        "question": "Which methods address semi-supervised node classification?",
+        "result_nodes": [
+          "n1",
+          "n2"
+        ],
+        "result_edges": [
+          "e1"
+        ],
+        "evidence": [
+          {
+            "source_id": "10.1000/primary",
+            "paragraph_id": "p1",
+            "quote": "semi-supervised node classification"
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "id": "q2",
+        "question": "How does GAT compare to GCN on Cora?",
+        "result_nodes": [
+          "n1",
+          "n2",
+          "n5"
+        ],
+        "result_edges": [
+          "e3"
+        ],
+        "evidence": [
+          {
+            "source_id": "10.2000/secondary",
+            "paragraph_id": "q2",
+            "quote": "outperforming GCN by 1.5 points"
+          }
+        ],
+        "unresolved": []
+      },
+      {
+        "id": "q3",
+        "question": "What metric is used to evaluate these methods?",
+        "result_nodes": [
+          "n4"
+        ],
+        "result_edges": [],
+        "evidence": [
+          {
+            "source_id": "10.1000/primary",
+            "paragraph_id": "p3",
+            "quote": "accuracy"
+          }
+        ],
+        "unresolved": []
+      }
+    ],
+    "alignment_notes": [
+      {
+        "aliases": [
+          "GCN",
+          "Graph Convolutional Network"
+        ],
+        "decision": "merged",
+        "reason": "same method across papers"
+      },
+      {
+        "aliases": [
+          "GAT",
+          "Graph Attention Networks"
+        ],
+        "decision": "merged",
+        "reason": "same method"
+      }
+    ],
+    "incremental_update": {}
+  },
+  "sources": [
+    {
+      "source_id": "10.1000/primary"
+    },
+    {
+      "source_id": "10.2000/secondary"
+    }
+  ],
+  "uncertainty": [],
+  "change_log": [],
+  "assumptions": [],
+  "verification_counts": {
+    "nodes_total": 5,
+    "nodes_with_evidence": 5,
+    "edges_total": 3,
+    "edges_with_evidence": 3,
+    "queries_total": 3,
+    "alignment_entries": 2,
+    "fail": 0,
+    "problems": []
+  },
+  "problems": [],
+  "alignment_notes": [
+    {
+      "aliases": [
+        "GCN",
+        "Graph Convolutional Network"
+      ],
+      "decision": "merged",
+      "reason": "same method across papers"
+    },
+    {
+      "aliases": [
+        "GAT",
+        "Graph Attention Networks"
+      ],
+      "decision": "merged",
+      "reason": "same method"
+    }
+  ],
+  "contract_check": {
+    "contract_total": 5,
+    "contract_covered": 1
+  }
+}

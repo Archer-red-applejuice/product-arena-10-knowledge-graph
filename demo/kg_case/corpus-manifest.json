@@ -1,0 +1,6 @@
+{
+  "papers": [
+    {"source_id": "10.1000/primary", "title": "Semi-Supervised Classification with Graph Convolutional Networks", "authors": ["Kipf", "Welling"], "year": 2017},
+    {"source_id": "10.2000/secondary", "title": "Graph Attention Networks", "authors": ["Velickovic", "Cucurull", "Casanova", "Romero", "Lio", "Bengio"], "year": 2018}
+  ]
+}

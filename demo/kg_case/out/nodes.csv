@@ -1,0 +1,6 @@
+id,type,label,aliases,paper,source_id,paragraph_id,quote,confidence
+n1,method,GCN,Graph Convolutional Network,primary,10.1000/primary,p1,scalable graph convolutional network (GCN),0.95
+n2,method,GAT,Graph Attention Networks,secondary,10.2000/secondary,q1,Graph Attention Networks (GAT),0.95
+n3,task,semi-supervised node classification,,primary,10.1000/primary,p1,semi-supervised node classification,0.9
+n4,metric,accuracy,,primary,10.1000/primary,p3,accuracy,0.9
+n5,material,Cora,,primary,10.1000/primary,p3,Cora dataset,0.95

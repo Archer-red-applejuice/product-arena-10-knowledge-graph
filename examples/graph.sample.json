@@ -1,0 +1,70 @@
+{
+  "_note": "示例，非正式案例结果。字段为 schema 示意，source_id/paragraph_id/quote 均为虚构。",
+  "case_id": "example-case",
+  "status": "ok",
+  "nodes": [
+    {
+      "id": "n001",
+      "type": "method",
+      "label": "Graph Convolutional Network",
+      "aliases": ["GCN", "graph convolutional network"],
+      "definition": "谱域图卷积的简化一阶近似",
+      "paper": "primary",
+      "mentions": [
+        {"source_id": "10.0000/example-primary", "paragraph_id": "P12", "section": "Methods",
+         "surface_form": "GCN", "quote": "we use a graph convolutional network (GCN)"}
+      ],
+      "confidence": 0.95
+    },
+    {
+      "id": "n002",
+      "type": "material",
+      "label": "Cora",
+      "aliases": ["Cora dataset"],
+      "definition": null,
+      "paper": "both",
+      "mentions": [
+        {"source_id": "10.0000/example-primary", "paragraph_id": "P34", "section": "Experiments",
+         "surface_form": "Cora", "quote": "the Cora citation network (2708 nodes)"}
+      ],
+      "confidence": 0.98
+    }
+  ],
+  "edges": [
+    {
+      "id": "e001",
+      "type": "uses",
+      "source": "n001",
+      "target": "n002",
+      "condition": "semi-supervised node classification",
+      "paper": "primary",
+      "evidence": [
+        {"source_id": "10.0000/example-primary", "paragraph_id": "P34", "section": "Experiments",
+         "quote": "we apply GCN to the Cora dataset"}
+      ],
+      "confidence": 0.95,
+      "uncertainty": null
+    }
+  ],
+  "queries": [
+    {
+      "id": "q1",
+      "query": "哪些方法被用于 Cora 数据集？",
+      "result_nodes": ["n001"],
+      "result_edges": ["e001"],
+      "evidence": [{"source_id": "10.0000/example-primary", "paragraph_id": "P34", "quote": "we apply GCN to the Cora dataset"}],
+      "unresolved": []
+    }
+  ],
+  "alignment_notes": [
+    {"id": "a1", "action": "merge", "node_ids": ["n001"], "basis": "GCN 为 Graph Convolutional Network 缩写（P12 定义）", "evidence": [{"source_id": "10.0000/example-primary", "paragraph_id": "P12", "quote": "graph convolutional network (GCN)"}], "confidence": 0.95}
+  ],
+  "incremental_update": {"new_nodes": [], "merged_nodes": [], "conflicts": []},
+  "sources": [
+    {"source_id": "10.0000/example-primary", "paper": "primary", "title": "Example Paper A", "authors": []},
+    {"source_id": "10.0000/example-secondary", "paper": "secondary", "title": "Example Paper B", "authors": []}
+  ],
+  "uncertainty": [],
+  "change_log": [],
+  "assumptions": []
+}

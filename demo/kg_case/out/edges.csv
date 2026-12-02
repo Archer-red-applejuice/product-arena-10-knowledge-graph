@@ -1,0 +1,4 @@
+id,type,source,target,condition,paper,source_id,paragraph_id,quote,confidence
+e1,uses,n1,n3,,primary,10.1000/primary,p1,graph convolutional network (GCN) for semi-supervised node classification,0.9
+e2,compares,n1,n2,uniform vs learned attention,secondary,10.2000/secondary,q1,learned attention weights over neighbors instead of uniform aggregation,0.9
+e3,outperforms,n2,n1,on Cora,secondary,10.2000/secondary,q2,"GAT improves accuracy to 83.0% on Cora, outperforming GCN by 1.5 points",0.95

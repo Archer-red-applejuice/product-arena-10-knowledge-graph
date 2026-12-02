@@ -1,0 +1,63 @@
+{
+  "case_id": "string (from /input/case.json)",
+  "status": "ok | partial | degraded | blocked",
+  "graph": {
+    "nodes": [
+      {
+        "id": "n1",
+        "type": "researcher | material | method | task | metric | conclusion",
+        "label": "node label",
+        "aliases": ["alias1", "alias2"],
+        "paper": "primary | secondary",
+        "mentions": [
+          {"source_id": "doi", "paragraph_id": "p-001", "quote": "verbatim text"}
+        ],
+        "confidence": 0.0
+      }
+    ],
+    "edges": [
+      {
+        "id": "e1",
+        "type": "uses | compares | outperforms | supports | contradicts",
+        "source": "n1",
+        "target": "n2",
+        "condition": "under what condition",
+        "paper": "primary | secondary",
+        "evidence": [
+          {"source_id": "doi", "paragraph_id": "p-001", "quote": "verbatim text"}
+        ],
+        "confidence": 0.0
+      }
+    ],
+    "queries": [
+      {
+        "id": "q1",
+        "question": "query question",
+        "result_nodes": ["n1"],
+        "result_edges": ["e1"],
+        "evidence": [{"source_id": "doi", "paragraph_id": "p-001", "quote": "verbatim text"}],
+        "unresolved": []
+      }
+    ],
+    "alignment_notes": [
+      {"aliases": ["a", "b"], "decision": "merged|distinct", "reason": "..."}
+    ],
+    "incremental_update": {}
+  },
+  "sources": [],
+  "uncertainty": [],
+  "change_log": [],
+  "assumptions": [],
+  "verification_counts": {
+    "nodes_total": 0,
+    "nodes_with_evidence": 0,
+    "edges_total": 0,
+    "edges_with_evidence": 0,
+    "queries_total": 0,
+    "alignment_entries": 0,
+    "fail": 0,
+    "problems": []
+  },
+  "problems": [],
+  "contract_check": {"contract_total": 0, "contract_covered": 0}
+}

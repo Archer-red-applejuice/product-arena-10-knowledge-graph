@@ -1,0 +1,10 @@
+{
+  "source_id": "10.1000/primary",
+  "doc": {
+    "paragraphs": [
+      {"paragraph_id": "p1", "section": "Abstract", "text": "We present a scalable graph convolutional network (GCN) for semi-supervised node classification on large graphs."},
+      {"paragraph_id": "p2", "section": "Introduction", "text": "The GCN aggregates neighboring node features uniformly across layers."},
+      {"paragraph_id": "p3", "section": "Experiments", "text": "GCN achieves 81.5% accuracy on the Cora dataset, outperforming the Label Propagation baseline."}
+    ]
+  }
+}

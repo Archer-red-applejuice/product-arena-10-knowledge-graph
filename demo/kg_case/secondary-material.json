@@ -1,0 +1,9 @@
+{
+  "source_id": "10.2000/secondary",
+  "doc": {
+    "paragraphs": [
+      {"paragraph_id": "q1", "section": "Abstract", "text": "Graph Attention Networks (GAT) use learned attention weights over neighbors instead of uniform aggregation."},
+      {"paragraph_id": "q2", "section": "Experiments", "text": "GAT improves accuracy to 83.0% on Cora, outperforming GCN by 1.5 points."}
+    ]
+  }
+}
